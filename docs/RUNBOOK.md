@@ -8,7 +8,7 @@ health: unknown
 deploy: not deployed
 next: confirm the HTML imports landed, then classify the review queue from the 2026-07-26 handoff
 owner: personal
-verdict: archive
+verdict: keep
 ---
 
 # bookmark-triage — Runbook
@@ -64,7 +64,7 @@ Last commit is `0550b44` (2026-09-02): add an MIT license, and drop the word "pr
 
 The 2026-07-26 handoff records one completed run: 1,094 bookmarks folded to 762 unique URLs (alive 638, gated 90, dead plus stale 34) and live buckets business 197, homelab 195, personal 158, followup 119, review 59. `out/` is absent here, so those counts are unverified. The handoff's open user steps are still the next work: confirm the `out/import_*.html` files were imported and the old duplicated folders removed, then walk the review queue and encode each verdict in `rules.json` until that bucket is empty. README roadmap items after that (Bitwarden vault cross-check, an Ollama suggestion pass, a web wrapper) have no code in this repo.
 
-Verdict reason: no code change since 2026-07-26 and no commit since 2026-09-02, so it is dormant, and the stdlib pipeline plus `rules.json` are worth keeping.
+Verdict reason: Q decided keep on 2026-12-01 (overruled the automated archive suggestion, which was based only on git recency).
 
 ## Links
 
